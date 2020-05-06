@@ -8,14 +8,14 @@ Skriver data till konsolen.
 
 **Hur Skriv() används:**
 
-`skriv ([parametrar])`
+`skriv([parametrar])`
 
 ## Längd()
 Returnerar längden på data. *Längd()* kan användas för att få antalet tecken i en sträng, antalet siffror i en variabel eller antalet element i en lista.
 
 **Hur Längd() används:**
 
-`längd ([data])`
+`längd([data])`
 
 ## In()
 Tar in användarinput från konsolen. *In()* används för att göra program interaktiva.
@@ -26,8 +26,8 @@ Tar in användarinput från konsolen. *In()* används för att göra program int
 
 **Exempel**
 ```php
-$namn = in ("Skriv ditt namn: ")
-skriv ($namn)
+$namn = in("Skriv ditt namn: ")
+skriv($namn)
 ```
 **Utdata**
 ```
@@ -44,9 +44,9 @@ Tömmer konsolen. Det kan vara praktiskt om ditt program behöver visa mycket in
 
 **Exempel**
 ```php
-skriv ("Hej, Världen!")
+skriv("Hej, Världen!")
 töm()
-skriv ("Hej")
+skriv("Hej")
 ```
 **Utdata**
 ```
@@ -62,9 +62,9 @@ Returnerar vilken datatyp något är.
 
 **Exempel**
 ```php
-skriv (typ("Hej"))
-skriv (typ(1))
-skriv (typ([1, 2, 3]))
+skriv(typ("Hej"))
+skriv(typ(1))
+skriv(typ([1, 2, 3]))
 ```
 **Utdata**
 ```
@@ -83,7 +83,7 @@ Konverterar data till sträng-/textdatatypen.
 
 **Exempel**
 ```php
-skriv (Sträng(20) + "3")
+skriv(Sträng(20) + "3")
 ```
 **Utdata**
 ```
@@ -99,7 +99,7 @@ Konverterar data till heltals-/nummerdatatypen.
 
 **Exempel**
 ```php
-skriv (Heltal("20") + 3)
+skriv(Heltal("20") + 3)
 ```
 **Utdata**
 ```
@@ -115,10 +115,10 @@ Konverterar data till booleskdatatypen
 
 **Exempel**
 ```php
-skriv (Bool(0))
-skriv (Bool(1))
-skriv (Bool("hej"))
-skriv (Bool(""))
+skriv(Bool(0))
+skriv(Bool(1))
+skriv(Bool("hej"))
+skriv(Bool(""))
 ```
 **Utdata**
 ```
@@ -136,7 +136,7 @@ Konverterar data till decimaldatatypen
 
 **Exempel**
 ```php
-skriv (Decimal("3.3") + 3)
+skriv(Decimal("3.3") + 3)
 ```
 **Utdata**
 ```
@@ -151,7 +151,7 @@ Konverterar data till listdatatypen
 
 **Exempel**
 ```php
-skriv (Lista("abc"))
+skriv(Lista("abc"))
 ```
 **Utdata**
 ```
@@ -167,7 +167,7 @@ Konverterar text till versaler (stora bokstäver).
 
 **Exempel**
 ```php
-skriv ("hej".versal())
+skriv("hej".versal())
 ```
 **Utdata**
 ```
@@ -183,7 +183,7 @@ Konverterar text till gemener (småbokstäver).
 
 **Exempel**
 ```php
-skriv ("Hej".gemen())
+skriv("Hej".gemen())
 ```
 **Utdata**
 ```
@@ -199,8 +199,8 @@ Returnerar sant om en sträng är endast versaler.
 
 **Exempel**
 ```php
-skriv ("HEJ".ärversal())
-skriv ("Hej".ärversal())
+skriv("HEJ".ärversal())
+skriv("Hej".ärversal())
 ```
 **Utdata**
 ```
@@ -227,9 +227,33 @@ Falskt
 ```
 
 ## Runda()
+Avrundar decimaltal till närmaste heltal. Du kan också avrunda till ett decimaltal genom att specificera antalet decimaler.
+
+**Hur Runda() används:**
+
+`runda([decimaltal], [antalet decimaler])`
+
+**Exempel 1**
+```php
+skriv(runda(1.2))
+```
+**Utdata**
+```
+1
+```
+**Exempel 2**
+```php
+skriv(runda(8.5673, 3))
+```
+**Utdata**
+```
+8.567
+```
 
 ## Funktioner för listor
 ### Lista()
+/i/ Se konvertering av datatyper -> Lista()
+
 ### Till()
 ### Bort()
 ### Infoga()
