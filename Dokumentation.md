@@ -1,5 +1,5 @@
 Dokumentation för Enkelt 3.2
-Senast uppdaterad 8 Maj 2020.
+Senast uppdaterad 9 Maj 2020.
 ___
 
 # Funktioner
@@ -573,28 +573,338 @@ Sant
 ```
 
 ## Matte
-### Abs()
-### Tak()
-### Golv()
-### Fakultet()
-### Sin()
-### Cos()
-### Tan()
-### Asin()
-### Acos()
-### Atan()
-### Potens()
-### Kvadratrot()
-### Log()
-### Grader()
-### Radianer()
+*Matte* är en av Enkelts inbyggda utökningsbibliotek. *Matte* innehåller olika funktioner realterat till matematik och uträkningar.
 
-## Datum & Tid
+Eftersom *Matte* är ett utökningsbibliotek behöver man specifiera `.matte` före varje funktionsanrop.
+
+**Hur Matte används:**
+
+`matte.[funktion]`
+
+### Abs()
+Returnerar det absoluta värdet av ett tal. Talet kan vara ett heltal eller decimaltal.
+
+**Hur Abs () används:**
+
+`matte.abs([tal])`
+
+**Exempel 1**
+```php
+$nummer = -2
+skriv(matte.abs($nummer))
+```
+**Utdata**
+```
+2
+```
+
+### Tak()
+Returnerar det minsta heltalet som inte är mindre än det tal som matats in.
+
+**Hur Tak() används:**
+
+`matte.tak([tal])`
+
+**Exempel 1**
+```php
+skriv(matte.tak(300.72))
+```
+**Utdata**
+```
+3001.0
+```
+**Exempel 2**
+```php
+1 skriv (matte.tak(-23.11))
+```
+**Utdata**
+```
+-23.0
+```
+
+### Golv()
+Returnerar det största heltalet som inte är större än det tal som matats in.
+
+**Hur Golv() används:**
+
+`matte.golv([tal])`
+
+**Exempel 1**
+```php
+skriv(matte.golv(300.72))
+```
+**Utdata**
+```
+300.0
+```
+
+**Exempel 2**
+```php
+skriv(matte.golv(-23.11))
+```
+**Utdata**
+```
+-24.0
+```
+
+### Fakultet()
+Returnerar fakulteten för det tal som matas in.
+För ett heltal större än noll är fakulteten lika med produkten av alla heltal från 1 upp till och med talet själv.
+
+**Hur Fakultet() används:**
+
+`matte.fakultet([tal])`
+
+**Exempel 1**
+```php
+skriv(matte.fakultet(23))
+```
+**Utdata**
+```
+25852016738884976640000
+```
+
+### Sin(), Cos(), & Tan()
+Sin()-funktionen returnerar sinus för det tal som matas in.
+Cos()-funktionen returnerar cosinus för det tal som matas in.
+Tan()-funktionen returnerar tangens för det tal som matas in.
+
+**Hur Sin(), Cos() & Tan() används:**
+
+`matte.sin([tal])`
+
+`matte.cos([tal])`
+
+`matte.tan([tal])`
+
+**Exempel**
+```php
+skriv(matte.sin(3))
+skriv(matte.cos(3))
+skriv(matte.tan(3))
+```
+**Utdata**
+```
+0.1411200080598672
+-0.9899924966004454
+-0.1425465430742778
+```
+
+### Asin(), Acos(), & Atan()
+Asin() returnerar bågsinus för det tal som matas in.
+
+Acos() returnerar bågcosinus för det tal som matas in.
+
+Atan() returnerar bågtangens för det tal som matas in.
+
+**Hur Asin(), Acos() & Atan() används:**
+
+`matte.asin([tal])`
+`matte.acos([tal])`
+`matte.atan([tal])`
+
+**Exempel**
+```php
+skriv(matte.asin(0.64))
+skriv(matte.acos(0.64))
+skriv(matte.atan(0.64))
+```
+**Utdata**
+```
+0.694498265626556
+0.8762980611683406
+0.5693131911006619
+```
+
+### Potens()
+Returnerar det första talet upphöjt till det andra talet.
+
+**Hur Potens() används:**
+
+`matte.potens([tal], [uphöjt till])`
+
+**Exempel**
+```php
+skriv(matte.potens(4, 3))
+```
+**Utdata**
+```
+64
+```
+
+### Kvadratrot()
+Ger kvadratroten av ett tal.
+
+**Hur Kvadratrot() används:**
+
+`matte.kvadratrot([tal])`
+
+**Exempel**
+```php
+skriv(matte.kvadratrot(10))
+```
+**Utdata**
+```
+3.1622776601683795
+```
+
+### Log()
+Returnerar logaritmen för ett tal.
+Logaritmen för ett tal a är den exponent x till vilket ett givet tal, med basen b, måste upphöjas för att anta värdet a.
+
+**Hur Log() används:**
+
+`matte.log([tal])`
+
+**Exempel**
+```php
+skriv(matte.log(10))
+```
+**Utdata**
+```
+2.302585092994046
+```
+
+### Grader() & Radianer()
+Grader()-funktionen konverterar *radianer* till *grader*.
+Radianer()-funktionen konverterar *grader* till *radianer*.
+
+Hur Grader() & Radianer() används:
+
+`matte.grader([radianer])`
+
+`matte.radianer([grader])`
+
+**Exempel**
+```php
+skriv(matte.grader(180))
+skriv(matte.radianer(10313.240312354817))
+```
+**Utdata**
+```
+10313.240312354817
+180.0
+```
+
+### E() & Pi()
+E() returnerar det matematiska konstanten *e*.
+
+Pi() returnerar *pi*.
+
+**Hur E() & Pi() används:**
+
+`matte.e()`
+
+`matte.pi()`
+
+**Exempel**
+```php
+skriv(matte.e())
+skriv(matte.pi())
+```
+**Utdata**
+```
+2.718281828459045
+3.141592653589793
+```
+
+## Tid
+*Tid* är en av Enkelts inbyggda utökningsbibliotek. *Tid* innehåller olika funktioner realterat till datum och tid.
+
+Eftersom *Tid* är ett utökningsbibliotek behöver man specifiera `.tid` före varje funktionsanrop.
+
+**Hur Tid används:**
+
+`tid.[funktion]`
+
 ### Epok()
+Returnerar antalet sekunder sedan 1:a januari 1970 (Unix-epoken).
+
+**Hur Epok() används:**
+
+`tid.epok()`
+
+**Exempel**
+```php
+skriv(tid.epok(x))
+```
+**Utdata**
+```
+1545925769.9618232
+```
+
 ### Tid()
+Returnerar dagens datum och tid. Kan även konvertera epoksekunder till läsbara datum.
+
+**Hur Tid() används:**
+
+`tid.tid()`
+
+`tid.tid([epoksekunder])`
+
+**Exempel**
+```php
+skriv(tid.tid())
+skriv(tid.tid(1545925769.9618232))
+```
+**Utdata**
+```
+Sat May 9 17:45:59 2020
+Thu Dec 27 15:49:29 2018
+```
+
 ### Datum()
+Tar in ett årtal en måndag, och en dag, och returnerar ett datumobjekt.
+
+**Hur Datum() används:**
+
+`tid.datum([år], [månad], [dag])`
+
+**Exempel**
+```php
+skriv(tid.datum(2020, 21, 5))
+skriv(typ(tid.datum(2020, 21, 5)))
+```
+**Utdata**
+```
+2020-05-09
+datum
+```
+
+
 ### Nu()
+Returnerar ett datum- & tidsobjekt med dagens datum och tid.
+
+**Hur Nu() används:**
+
+`tid.nu()`
+
+**Exempel**
+```php
+skriv(tid.nu())
+skriv(typ(tid.nu()))
+```
+**Utdata**
+```
+2020-05-09 21:06:31.142564
+datum & tid
+```
+
 ### Idag()
+Returnerar dagens datum i ett datumobjekt.
+
+**Hur Idag() används:**
+
+`tid.idag()`
+
+**Exempel**
+```php
+skriv(tid.idag())
+```
+**Utdata**
+```
+2020-05-09
+```
 
 ## Arbete med filer
 /i/ Går inte att använda i webbredigeraren
@@ -1130,7 +1440,8 @@ inte | Används i Om () och Anom () "svänger om" en boolesk.
 returnera | Används i funktioner när man ska returnera ett värde.
 och	| och kan användas i om/anom uttryck samt i medan-loopar. Och gör att man kan kolla om två uttryck stämmer.
 eller | eller kan användas i om/anom uttryck samt i medan-loopar. Och gör att man kan kolla om ett eller ett annat uttryck stämmer.
-
+global | infoga en global variabel.
+passera | ignorera resten.
 ___
 
 # Operatorer
