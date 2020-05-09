@@ -1,4 +1,4 @@
-Dokumentation för Enkelt 3.2
+Dokumentation för Enkelt 4.0
 Senast uppdaterad 9 Maj 2020.
 ___
 
