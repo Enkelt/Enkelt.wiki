@@ -1520,8 +1520,43 @@ Om du har gjort ett bibliotek och du vill dela det med dig så kan du ladda upp 
 
 
 ### Utökningar
+Utökningar är liknade till bibliotek men med den skillnaden att de skrivs i Python och inte i Enkelt. Utökningsbibliotek har filtypen *.epy*.
 
-## Pilfunktioner
+**Hur utökningar används:**
+
+`utöka [utökningsbibliotek]`
+
+**Hur skriver man ett utökningsbibliotek?**
+
+- Skapa en *.epy* fil.
+- Skriv dina funktioner med Python.
+- Se till att namnen på de funkioner som kommer kunna användas via Enkelt fäljer det här namntemat: `[namnet på ditt utökningsbibliotek]__enkelt__[namnet på din funktion]`
+
+**Exempel**
+
+Utökningsbibliotek: (`bibliotek.epy`)
+```python3
+def bibliotek__enkelt__funktion1(var1):
+    return funktion2() + var1
+
+def funktion2():
+    return 1+2
+```
+
+Enkeltskript: (`kod.e`)
+```php
+utöka bibliotek
+
+skriv(bibliotek.funktion1(3))
+skriv (bibliotek.funktion2())
+```
+
+**Utdata**
+```
+6
+Syntaxfel
+```
+
 ## Lambda-funktioner
 *Lambda-funktioner* är ett ganska så avancerat koncept, men i sin enklaste form är de enradiga funktioner.
 
