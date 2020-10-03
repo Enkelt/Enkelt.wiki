@@ -1,5 +1,5 @@
-Dokumentation för Enkelt 4.0
-Senast uppdaterad 9 Maj 2020.
+Dokumentation för Enkelt 5.0
+Senast uppdaterad 3 Oktober 2020.
 ___
 
 # Funktioner
@@ -22,12 +22,12 @@ Tar in användarinput från konsolen. *In()* används för att göra program int
 
 **Hur In() används:**
 
-`in ([titel])`
+`in([titel])`
 
 **Exempel**
 ```php
-$namn = in("Skriv ditt namn: ")
-skriv($namn)
+namn = in("Skriv ditt namn: ")
+skriv(namn)
 ```
 **Utdata**
 ```
@@ -40,7 +40,7 @@ Tömmer konsolen. Det kan vara praktiskt om ditt program behöver visa mycket in
 
 **Hur Töm() används:**
 
-`töm ()`
+`töm()`
 
 **Exempel**
 ```php
@@ -270,10 +270,10 @@ Lägger till element i listor.
 
 **Exempel**
 ```php
-$lista = ["a", "b"]
-skriv ($lista)
-$lista.till("c")
-skriv($lista)
+lista = ["a", "b"]
+skriv (lista)
+lista.till("c")
+skriv(lista)
 ```
 **Utdata**
 ```
@@ -290,10 +290,10 @@ Tar bort element från listor.
 
 **Exempel**
 ```php
-$lista = ["a", "b"]
-skriv($lista)
-$lista.bort(1)
-skriv($lista)
+lista = ["a", "b"]
+skriv(lista)
+lista.bort(1)
+skriv(lista)
 ```
 **Utdata**
 ```
@@ -310,10 +310,10 @@ Infogar element till specifika platser i listor.
 
 **Exempel**
 ```php
-$lista = ["a", "b"]
-skriv($lista)
-$lista.infoga(1, "c")
-skriv($lista)
+lista = ["a", "b"]
+skriv(lista)
+lista.infoga(1, "c")
+skriv(lista)
 ```
 **Utdata**
 ```
@@ -330,10 +330,10 @@ Returnerar indexnumret för ett element i en lista.
 
 **Exempel**
 ```php
-$lista = ["a", "b", "c"]
-skriv($lista.index("a"))
-skriv($lista.index("c"))
-skriv($lista.index("b"))
+lista = ["a", "b", "c"]
+skriv(lista.index("a"))
+skriv(lista.index("c"))
+skriv(lista.index("b"))
 ```
 **Utdata**
 ```
@@ -351,8 +351,8 @@ Sorterar listor (a-ö/0-9).
 
 **Exempel 1**
 ```php
-$lista = ["a", "c", "b"]
-skriv(sortera($lista))
+lista = ["a", "c", "b"]
+skriv(sortera(lista))
 ```
 **Utdata**
 ```
@@ -360,8 +360,8 @@ skriv(sortera($lista))
 ```
 **Exempel 2**
 ```php
-$lista = [1, 10, 2, 0]
-skriv(sortera($lista))
+lista = [1, 10, 2, 0]
+skriv(sortera(lista))
 ```
 **Utdata**
 ```
@@ -377,8 +377,8 @@ Konvertera strängar till en listor. Du kan specificera separatorn (förvalet ä
 
 **Exempel 1**
 ```php
-$sträng = "Hej världen"
-skriv($sträng.dela())
+sträng = "Hej världen"
+skriv(sträng.dela())
 ```
 **Utdata**
 ```
@@ -386,8 +386,8 @@ skriv($sträng.dela())
 ```
 **Exempel 2**
 ```php
-$sträng = "1,2,3,4"
-skriv($sträng.dela(","))
+sträng = "1,2,3,4"
+skriv(sträng.dela(","))
 ```
 **Utdata**
 ```
@@ -395,8 +395,8 @@ skriv($sträng.dela(","))
 ```
 **Exempel 3**
 ```
-$sträng = "1,2,3,4"
-skriv($sträng.dela(",", 2))
+sträng = "1,2,3,4"
+skriv(sträng.dela(",", 2))
 ```
 **Utdata**
 ```
@@ -412,8 +412,8 @@ Motsatsen till *Dela()*. Fogar ihop listor till strängar.
 
 **Exempel 1**
 ```php
-$lista = ["a", "b", "c"]
-skriv("".foga($lista))
+lista = ["a", "b", "c"]
+skriv("".foga(lista))
 ```
 **Utdata**
 ```
@@ -421,8 +421,8 @@ abc
 ```
 **Exempel 2**
 ```php
-$lista = ["a", "b", "c"]
-skriv(",".foga($lista))
+lista = ["a", "b", "c"]
+skriv(",".foga(lista))
 ```
 **Utdata**
 ```
@@ -430,12 +430,12 @@ a,b,c
 ```
 **Exempel 3**
 ```php
-$lista = ["a", "b", "c"]
-skriv(" -*- ".foga($lista))
+lista = ["a", "b", "c"]
+skriv(" hej ".foga(lista))
 ```
 **Utdata**
 ```
-a -*- b -*- c
+a hej b hej c
 ```
 
 ### Blanda
@@ -447,9 +447,9 @@ Blandar en lista slumpmässigt.
 
 **Exempel**
 ```php
-$lista = ["a", "c", "b"]
-skriv($lista.blanda())
-skriv($lista.blanda())
+lista = ["a", "c", "b"]
+skriv(lista.blanda())
+skriv(lista.blanda())
 ```
 **Utdata**
 ```
@@ -470,8 +470,8 @@ Returnera en lista med alla nycklar i ett lexikon.
 
 **Exempel**
 ```php
-$lexikon = {"a": "Ananas", "b": "Banan", "c": "Citron"}
-skriv ($lexikon.nycklar())
+lexikon = {a: "Ananas", b: "Banan", c: "Citron"}
+skriv(lexikon.nycklar())
 ```
 **Utdata**
 ```
@@ -487,9 +487,9 @@ Ersätta tecken och/eller strängdelar i strängar.
 
 **Exempel 1**
 ```php
-$var = "Haj!"
-$var = $var.ersätt("a", "e")
-skriv($var)
+var = "Haj!"
+var = var.ersätt("a", "e")
+skriv(var)
 ```
 **Utdata**
 ```
@@ -497,9 +497,9 @@ Hej!
 ```
 **Exempel 2**
 ```php
-$var = "Hej!"
-$var = $var.ersätt("!", "")
-skriv($var)
+var = "Hej!"
+var = var.ersätt("!", "")
+skriv(var)
 ```
 **Utdata**
 ```
@@ -509,7 +509,7 @@ Hej
 ### Slump()
 Genererar slumpmässiga heltal.
 
-**Hur Slump () används:**
+**Hur Slump() används:**
 
 `slump([start], [slut])`
 
@@ -535,8 +535,8 @@ Genererar ett slumpmässigt val från en lista eller ett lexikon.
 
 **Exempel**
 ```php
-$val = ["a", "b", "c"]
-skriv(slumpval($val))
+val = ["a", "b", "c"]
+skriv(slumpval(val))
 ```
 **Utdata**
 ```
@@ -549,14 +549,14 @@ b
 ## Ärnum()
 Kollar om en sträng är en siffra.
 
-**Hur Ärnum () används:**
+**Hur Ärnum() används:**
 
 `[data].ärnum()`
 
 **Exempel 1**
 ```php
-$nummer = 2
-skriv($nummer.ärnum())
+nummer = 2
+skriv(nummer.ärnum())
 ```
 **Utdata**
 ```
@@ -564,8 +564,8 @@ Attributfel (rad 2)
 ```
 **Exempel 2**
 ```php
-$nummer = "2"
-skriv($nummer.ärnum())
+nummer = "2"
+skriv(nummer.ärnum())
 ```
 **Utdata**
 ```
@@ -584,14 +584,14 @@ Eftersom *Matte* är ett utökningsbibliotek behöver man specifiera `.matte` f�
 ### Abs()
 Returnerar det absoluta värdet av ett tal. Talet kan vara ett heltal eller decimaltal.
 
-**Hur Abs () används:**
+**Hur Abs() används:**
 
 `matte.abs([tal])`
 
 **Exempel 1**
 ```php
-$nummer = -2
-skriv(matte.abs($nummer))
+nummer = -2
+skriv(matte.abs(nummer))
 ```
 **Utdata**
 ```
@@ -909,7 +909,7 @@ skriv(tid.idag())
 ## Arbete med filer
 /i/ Går inte att använda i webbredigeraren
 ### Öppna()
-Öppnar textfiler. Funktionen tar in två argument: ett filnamn/sökväg och ett öppningsläge som kan vara *'l'* för läs eller *'ö'* för överför. Man kan också lägga till ett *'+'* för *'l'* för att skapa filen om den inte hittas: *'l+'*, medan ett *'+''* efter *'ö'* öppnar filen för både läsning och skrivning: *'ö+''*.
+Öppnar textfiler. Funktionen tar in två argument: ett filnamn/sökväg och ett öppningsläge som kan vara *'r'* (read) för att läsa, *'w'* (write) för överförning av text, eller *'a'* (append) för att överföra text utan att skriva över det gamla innehållet. Man kan också lägga till ett *'+'* för *'w'* för att skapa filen om den inte hittas. *'r+'* öppnar filen för både läsning och överförning.
 
 **Hur Öppna() används:**
 
@@ -917,9 +917,8 @@ skriv(tid.idag())
 
 **Exempel**
 ```php
-öppna('min_fil.txt', 'l') som $minFil {
+öppna('min_fil.txt', 'w+') som minFil:
     ...
-}
 ```
 
 ### Läs()
@@ -931,9 +930,8 @@ Läser innehållet från öppna texfiler.
 
 **Exempel**
 ```php
-öppna('min_fil.txt', 'l') som $minFil {
-    skriv($minFil.läs())
-}
+öppna('min_fil.txt') som minFil:
+    skriv(minFil.läs())
 ```
 
 ### Överför()
@@ -945,11 +943,8 @@ Läser innehållet från öppna texfiler.
 
 **Exempel**
 ```php
-öppna("fil.txt", "ö+") som $fil {
-    skriv ($fil.läs())
-    skriv($fil.överför("ny text"))
-    skriv ($fil.läs())
-}
+öppna("fil.txt", "w+") som fil:
+    fil.överför("ny text")
 ```
 **Utdata**
 ```
@@ -965,34 +960,34 @@ Text-/strängvariabler deklareras med enkla eller dubbla citattecken. En sträng
 
 **Hur strängvariabler används:**
 
-`$variabel = "text"`
+`variabel = "text"`
 
 ## Heltal
 Heltalsvariabler innehåller heltal.
 
 **Hur heltalsvariabler används:**
 
-`$variabel = 2`
+`variabel = 2`
 
 ## Lista
 Listor är en variabeldatatyp där du kan spara flera värden i samma variabel och under samma variabelnamn. Listor deklareras med fyrkantiga parenteser, alltså *\[* och *\]*. Saker i listor kallas för element och de separeras med kommatecken.
 
 **Hur listor används:**
 
-`$variabel = ["a", 1]`
+`variabel = ["a", 1]`
 
 ## Lexikon
-Lexikon är en variabeldatatyp som fungera lite som listor men med den skillnaden att istället för att ge alla element en indexnummer har de en nyckel. Lexikon deklareras med krulliga parenteser, alltså *{* och *}*. Varje element beskrivs först med en nyckel följt av ett kolon och sedan ett värde för elementet.
+Lexikon är en variabeldatatyp som fungera lite som listor men med den skillnaden att istället för att ge alla element en indexnummer har de en nyckel. Lexikon deklareras med krulliga parenteser, alltså *{* och *}*. Varje element beskrivs först med en nyckel följt av ett kolon och sedan ett värde för elementet. Nycklar kan skrivas med eller utan citationstecken runt sig.
 
 **Hur lexikon används:**
 
-`$variabel = {"a": "alpha", "b": "beta", "namn": "Edvard"}`
+`variabel = {a: "alpha", b: "beta", namn: "Edvard"}`
 
 **Exempel**
 ```php
-$var = {"a": "alpha", "b": "beta", "namn": "Edvard"}
-skriv($var["a"])
-skriv($var["namn"])
+var = {a: "alpha", b: "beta", namn: "Edvard"}
+skriv(var["a"])
+skriv(var["namn"])
 ```
 **Utdata**
 ```
@@ -1005,9 +1000,9 @@ Boolesk-variabler är antingen sanna eller falska.
 
 **Hur booleskvariabler används:**
 
-`$variabel = Sant`
+`variabel = Sant`
 
-`$variabel = Falskt`
+`variabel = Falskt`
 
 ___
 
@@ -1019,14 +1014,13 @@ Kör koden innom satsen om uttrycket stämmer.
 
 **Hur Om() används:**
 
-`om([uttryck]) {}`
+`om([uttryck])`
 
 **Exempel 1**
 ```php
-$var = Sant
-om($var == Sant) {
+var = Sant
+om var == Sant:
     skriv("Sant!")
-}
 ```
 **Utdata**
 ```
@@ -1034,10 +1028,9 @@ Sant!
 ```
 **Exempel 2**
 ```php
-$var = Falskt
-om ($var == Sant) {
+var = Falskt
+om var == Sant:
     skriv ("Sant!")
-}
 ```
 **Utdata**
 ```
@@ -1049,16 +1042,15 @@ Kör koden inom satsen om uttrycket stämmer och det föregående uttrycket inte
 
 **Hur Anom() används:**
 
-`anom([uttryck]) {}`
+`anom([uttryck]):`
 
 **Exempel**
 ```php
-$var = Sant
-om($var == Sant) {
+var = Sant
+om var == Sant:
     skriv("Sant!")
-} anom($var == Falskt) {
+anom var == Falskt:
     skriv("Falskt!")
-}
 ```
 **Utdata**
 ```
@@ -1070,17 +1062,16 @@ Kör koden inom satsen om alla tidigare *Om()*- & *Anom()*-uttryck inte stämmer
 
 **Hur annars används:**
 
-`annars {}`
+`annars:`
 
 **Exempel**
 /i/ Du kan använda dig av nyckelorden: *och* & *eller*, i om- och anom-uttryck.
 ```php
-$var = Sant
-om($var == Sant och längd($var) == 3) {
+var = Sant
+om var == Sant och längd(var) == 3:
     skriv("Sant!")
-} annars {
+annars:
     skriv("Falskt!")
-}
 ```
 **Utdata**
 ```
@@ -1098,8 +1089,8 @@ Ett sätt att använda om- och annars-uttryck på en rad.
 
 Skriv en hälsning om ett namn givits.
 ```php
-$namn = in("Skriv ditt namn: ")
-skriv("Hej" + $namn om $namn != "" annars "Inget namn givet!")
+namn = in("Skriv ditt namn: ")
+skriv("Hej" + namn om namn != "" annars "Inget namn givet!")
 ```
 **Utdata**
 ```
@@ -1120,9 +1111,8 @@ En för loop används för att "loopa över" något. Man kan b.la. loopa igenom 
 Här är en för loop som skriver ut siffrorna 0 till 10. I för-loopen har man en variabel som ändras, man brukar ofta kalla den variabeln för i.
 
 ```php
-för($i; inom området(0,11)) {
-    skriv($i)
-}
+för i inom området(0,11):
+    skriv(i)
 ```
 **Utdata**
 ```
@@ -1148,11 +1138,10 @@ Lägg märke till att om man du vill loopa upp till 10 måste du skriva `område
 Här är en för-loop som loopar genom alla element i en lista.
 
 ```php
-$lista = ["a", "b", "c"]
+lista = ["a", "b", "c"]
 
-för($ak; inom $lista) {
-    skriv ($sak)
-}
+för(sak inom lista):
+    skriv (sak)
 ```
 **Utdata**
 ```
@@ -1165,12 +1154,11 @@ c
 Här är en för-loop som loopar genom alla element i en lista samt numrerar elementen.
 
 ```php
-$lista = ["a", "b", "c"]
+lista = ["a", "b", "c"]
 
-för($index, $sak; inom numrera($lista)) {
-    skriv ($sak)
-    skriv ($index)
-}
+för index, sak inom numrera(lista):
+    skriv (sak)
+    skriv (index)
 ```
 **Utdata**
 ```
@@ -1189,11 +1177,11 @@ Medan-loopen kör koden inom sig så länge som ett uttryck stämmer.
 
 Här är en medan-loop som räknar upp siffrorna 0 till 10.
 ```php
-$i = 0
+i = 0
 
-medan($i < 10) {
-    skriv ($i)
-}
+medan i < 10:
+    skriv (i)
+    i += 1
 ```
 **Utdata**
 ```
@@ -1231,15 +1219,14 @@ När man vill returnera något så använder man nyckelordet `returnera` + det m
 
 **Hur funktioner används:**
 
-`def funktionsnamn([argument]) {}`
+`def funktionsnamn([argument]):`
 
 **Exempel 1**
 
 Här är en funktion som adderar ihop två nummer.
 ```php
-def addition($num_a, $num_b) {
-    returnera $num_a+$num_b
-}
+def addition(num_a, num_b):
+    returnera num_a+num_b
 
 skriv(addition(1, 2))
 ```
@@ -1252,9 +1239,8 @@ skriv(addition(1, 2))
 
 Här är en funktion som skriver ut text.
 ```php
-def skrivare($text) {
-    skriv($text)
-}
+def skrivare(text):
+    skriv(text)
 
 skrivare("Hej, Världen!")
 ```
@@ -1268,34 +1254,31 @@ Klasser är ett lite mer komplicerat koncept inom programmering men de är väld
 
 **Hur Klasser används:**
 
-`klass klassensNamn {}`
+`klass [namn]:`
 
 **Exempel 1**
 
 Ett objekt som representerar en person
 ```php
-klass person {
-    def __init__($själv, $namn, $ålder) {
-        $själv.$namn = $namn
-        $själv.$ålder = $ålder
-    }
+klass person:
+    def __init__(själv, namn, ålder):
+        själv.namn = namn
+        själv.ålder = ålder
 
-    def åldra($själv) {
-        $själv.ålder = $själv.ålder + 1
-    }
-}
+    def åldra(själv):
+        själv.ålder = själv.ålder + 1
 
 # En person 
-$person1 = person("Karl", 25)
-skriv($person1.$namn)
-skriv($person1.$ålder)
-$person1.åldra()
-skriv($person.$ålder)
+person1 = person("Karl", 25)
+skriv(person1.namn)
+skriv(person1.ålder)
+person1.åldra()
+skriv(person.ålder)
 
 # En annan person.
-$person2 = person("Jonas", 2)
-skriv($person2.$namn)
-skriv($person2.$ålder)
+person2 = person("Jonas", 2)
+skriv(person2.namn)
+skriv(person2.ålder)
 ```
 **Utdata**
 ```
@@ -1305,7 +1288,7 @@ Karl
 Jonas
 2
 ```
-/i/ OBS! Märkt att funktioner i klasser altid tar `$själv` som första argument!
+/i/ OBS! Märkt att funktioner i klasser altid tar `själv` som första argument!
 
 ## Felhantering
 Felhantering gå ut på att fånga och kasta felmeddelanden i sitt program.
@@ -1315,13 +1298,12 @@ Används då du inte kan vara säker på att något kommer att fungera, d.v.s. a
 
 **Hur försök används:**
 
-`försök {}`
+`försök:`
 
 **Exempel**
 ```php
-försök {
+försök:
     # Kod som kan kasta felmeddelanden.
-}
 ```
 ### Kasta()
 Med *Kasta()*-funktionen kan du skapa ett felmeddelande som kan fångas i `fånga`.
@@ -1332,15 +1314,13 @@ Med *Kasta()*-funktionen kan du skapa ett felmeddelande som kan fångas i `fång
 
 **Exempel**
 ```php
-$var = in("Skriv ett nummer lägre en 5: ")
+var = in("Skriv ett nummer lägre en 5: ")
 
 försök {
-    om ($var < 5) {
+    om var < 5:
         skriv ("OK!")
-    } annars {
+    annars:
         kasta("För stort!")
-    }
-}
 ```
 
 ### Fånga
@@ -1348,22 +1328,20 @@ Med *Fånga()* fångar du felmeddelanden.
 
 **Hur Fånga() används:**
 
-`fånga $[variabelnamn för felmeddelander] {}`
+`fånga [variabelnamn för felmeddelander]:`
 
 **Exempel**
 ```php
-$var = in("Skriv ett nummer lägre en 5: ")
+var = in("Skriv ett nummer lägre en 5: ")
 
-försök {
-    om ($var < 5) {
+försök:
+    om var < 5:
         skriv ("OK!")
-    } annars {
+    annars:
         kasta("För stort!")
-    }
-}
-fånga $error {
-    skriv ($error)
-}
+
+fånga error:
+    skriv (error)
 ```
 **Utdata (variation 1)**
 ```
@@ -1381,25 +1359,23 @@ För stort!
 
 **Hur slutligen används:**
 
-`slutligen {}`
+`slutligen:`
 
 **Exempel**
 ```php
-$var = in("Skriv ett nummer lägre en 5: ")
+var = in("Skriv ett nummer lägre en 5: ")
 
-försök {
-    om ($var < 5) {
+försök:
+    om var < 5:
         skriv ("OK!")
-    } annars {
+    annars:
         kasta("För stort!")
-    }
-}
-fånga $error {
-    skriv ($error)
-}
-slutligen {
+
+fånga error:
+    skriv (error)
+
+slutligen:
     skriv ("Hej då!")
-}
 ```
 **Utdata (variation 1)**
 ```
@@ -1429,14 +1405,14 @@ Nyckelord | Beskrivning
 --- | ---
 Falskt  | Boolesk, sant
 Sant | Boolesk, sant.
-annars | Används efter Om () och/eller Anom (). Körs bara om Om () -uttrycket och/ellerAnom () -uttrycket inte stämmer/är falskt.
+annars | Används efter Om() och/eller Anom(). Körs bara om Om() -uttrycket och/eller Anom() -uttrycket inte stämmer/är falskt.
 bryt | Används i loopar. Bryter ut ur loopen och fortsätter programmet som vanligt. Används främst i medan-loopar.
 def | Kort för: definiera. Används för att definiera/deklarera funktioner. Funktioner deklareras alltid högst upp i koden.
 fortsätt | Används i loopar. Hoppar över resten av loopen och går vidare till början.
-inom | Används i för-loopar: för $i, inom området(0,11) {}.
+inom | Används i för-loopar: för i, inom området(0,11) {}.
 matte_e | Används för att få siffran e.
 matte_pi | Används för att få pi.
-inte | Används i Om () och Anom () "svänger om" en boolesk.
+inte | Används i Om() och Anom() "svänger om" en boolesk.
 returnera | Används i funktioner när man ska returnera ett värde.
 och	| och kan användas i om/anom uttryck samt i medan-loopar. Och gör att man kan kolla om två uttryck stämmer.
 eller | eller kan användas i om/anom uttryck samt i medan-loopar. Och gör att man kan kolla om ett eller ett annat uttryck stämmer.
@@ -1457,11 +1433,11 @@ Operator | Beskrivning
 - | Subtraktion, minus.
 * | Multiplikation, gånger.
 / | Division, snedstreck.
-% | Modulo, procent, procent tecken.
+% | Modulo, procent, procenttecken.
 < | Mindre än.
 > | Större än.
 = | Lika med.
-== | Kontroll-lika med.
+== | Lika med i kontrollsyfte.
 ! | Inte.
 != | Inte lika med.
 . | Punkt.
@@ -1476,7 +1452,7 @@ ___
 # Avancerade funktioner
 
 ## Importering
-*Importering* går ut på att använda externa bibliotek i sin kod. Vad betyder det? Jo, I Enkelt så finns det mycket inbyggda funktioner, men om du har gjort en funktion som du tycker är praktisk så kan du göra den till ett *bibliotek*. Ett bibliotek är en enkelt-fil som innehåller en eller flera funktioner. Du kan sedan importera filen in i ett annat enkelt-projekt och använda funktionerna från biblioteket där utan att behöva kopiera in dem eller skriva av dem.
+*Importering* går ut på att använda externa bibliotek i sin kod. Vad betyder det? Jo, I Enkelt så finns det en del inbyggda funktioner, men om du har gjort en funktion som du tycker är praktisk så kan du göra den till ett *bibliotek*. Ett bibliotek är en enkelt-fil som innehåller en eller flera funktioner. Du kan sedan importera filen in i ett annat enkelt-projekt och använda funktionerna från biblioteket där utan att behöva kopiera in dem eller skriva av dem.
 
 **Hur Importering används:**
 
@@ -1487,13 +1463,11 @@ Exempel på hur importering kan användas. Vi har två enkelt-filer: *matematik.
 
 #### matematik.e
 ```php
-def addera($num1, $num2) {
-    returnera $num1+$num2
-}
+def addera(num1, num2):
+    returnera num1+num2
 
-def subtrahera($num1, $num2) {
-    returnera $num1-$num2
-}
+def subtrahera(num1, num2):
+    returnera num1-num2
 ```
 #### kod.e
 ```php
@@ -1524,13 +1498,13 @@ Utökningar är liknade till bibliotek men med den skillnaden att de skrivs i Py
 
 **Hur utökningar används:**
 
-`utöka [utökningsbibliotek]`
+`importera [utökningsbibliotek]`
 
 **Hur skriver man ett utökningsbibliotek?**
 
 - Skapa en *.epy* fil.
 - Skriv dina funktioner med Python.
-- Se till att namnen på de funkioner som kommer kunna användas via Enkelt fäljer det här namntemat: `[namnet på ditt utökningsbibliotek]__enkelt__[namnet på din funktion]`
+- Se till att namnen på de funkioner som kommer kunna användas via Enkelt fäljer det här namnformatet: `[namnet på ditt utökningsbibliotek]__enkelt__[namnet på din funktion]`
 
 **Exempel**
 
@@ -1562,14 +1536,14 @@ Syntaxfel
 
 **Hur lambda-funktioner används:**
 #### Deklarering
-`$[variabel] => ([kommaseparerade argument]) {[kod...]}`
+`[variabel] => [kommaseparerade argument] : [kod...]`
 #### Användning
-`$[variabel]([kommaseparerade värden])`
+`[variabel]([kommaseparerade värden])`
 
 **Exempel**
 ```php
-$var => ($a, $b) {$a + $b}
-skriv($var(1, 2))
+var => a, b : a + b
+skriv(var(1, 2))
 ```
 **Utdata**
 ```
